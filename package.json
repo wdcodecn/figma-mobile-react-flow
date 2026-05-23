@@ -1,0 +1,24 @@
+{
+  "name": "figma-mobile-react-flow",
+  "version": "0.2.0",
+  "private": false,
+  "type": "module",
+  "description": "Turn Figma mobile app frames into React/Vite flows with automated regression testing",
+  "scripts": {
+    "capture": "node scripts/capture-figma-data.mjs",
+    "measure": "node scripts/measure-dom.mjs",
+    "compare": "node scripts/compare-spec.mjs",
+    "run-comparison": "node scripts/run-comparison.mjs",
+    "generate-docs": "node scripts/generate-page-docs.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "playwright": "^1.60.0",
+    "sharp": "^0.34.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wdcodecn/figma-mobile-react-flow.git"
+  },
+  "homepage": "https://github.com/wdcodecn/figma-mobile-react-flow#readme"
+}
